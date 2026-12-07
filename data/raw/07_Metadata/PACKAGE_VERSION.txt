@@ -1,0 +1,6 @@
+Smart Water Egypt - FINAL PYTHON PACKAGE
+Build date: 2026-09-13
+Core water: 2017/18-2023/24, 27 governorates per year
+Population: 2018-2024, 27 governorates per year
+WASH: EFHS 2021, 26 surveyed governorates + North Sinai explicit missing
+Official SDG 6 localization benchmark: MPED/UNDP Egypt 2023, 26 scores + North Sinai N/A

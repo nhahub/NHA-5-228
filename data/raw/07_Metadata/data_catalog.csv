@@ -1,0 +1,22 @@
+﻿file,tier,recommended_use,description,grain
+01_Core/governorate_analysis_master.csv,CORE,START HERE,Water joined to same-reference-year agriculture and static dimensions.,governorate + reference_year
+01_Core/governorate_water_panel.csv,CORE,Core water EDA,"Standardized production, consumption, loss and water gap.",governorate + fiscal_year
+01_Core/governorate_agriculture_panel.csv,CORE,Agriculture EDA,27 governorates x 2011-2023; malformed national reuse rows removed.,governorate + year
+01_Core/national_water_production_consumption.csv,CORE,National trend,National production/consumption series.,fiscal_year
+01_Core/water_aggregate_regions.csv,REFERENCE,Coverage check,Canal Cities/Egypt totals isolated to prevent double counting.,fiscal_year + aggregate
+02_SDG6/national_sdg6_benchmarks.csv,CORE SDG6,Benchmark,UN-Water + nonduplicate UNICEF + selected FAO indicators.,source + indicator + period
+02_SDG6/lake_water_quality_panel.csv,HIGH,SDG 6.3,"Lake WQI + monitoring-point count, 2019-2022.",lake + year
+02_SDG6/wastewater_national_panel.csv,HIGH,SDG 6.3,Treatment/collection/capacity + station count.,fiscal_year
+02_SDG6/treated_wastewater_forestry_modern.csv,HIGH,Preferred reuse series,Modern-methodology treated wastewater reused for forestry.,governorate + fiscal_year
+02_SDG6/treated_wastewater_forestry_historical.csv,SUPPORTING,Historical context only,Longer source-as-published series; do not append blindly to modern methodology.,governorate + published year
+02_SDG6/forestry_reuse_area_modern.csv,HIGH,Reuse area,"Area benefiting from treated wastewater, modern methodology.",governorate + fiscal_year
+02_SDG6/environmental_pressure_governorate.csv,SUPPORTING,SDG 6.3 context,"Canal/drain waste + sludge, units not exposed.",governorate + year
+03_Agriculture/irrigation_system_efficiency.csv,HIGH,SDG 6.4,Drip vs sprinkler efficiency by crop group.,year + crop_group + system
+03_Agriculture/irrigation_water_productivity.csv,HIGH,SDG 6.4,Drip/sprinkler/flood water productivity.,year + system
+04_National_Context/mwri_water_balance_2024_2025.csv,HIGH,Water gap,Official MWRI demand/resources/reuse balance.,indicator
+05_Supporting/*,SUPPORTING,Recommendations/case studies,"MWRI, HCWW, hydrology; not for governorate ranking.",varies
+06_Dimensions/dim_governorate.csv,DIMENSION,Maps/joins,Canonical 27 governorates + coordinates + static population/climate context.,governorate
+06_Dimensions/governorate_population_2018_2024.csv,CORE DIMENSION,Population-normalized features,CAPMAS annual governorate population estimates matched to 2018-2024 reference years.,governorate + year
+02_SDG6/governorate_wash_2021.csv,CORE SDG6,2021 cross-sectional SDG 6.1/6.2 analysis,"EFHS 2021 improved drinking-water source, improved non-shared toilet and handwashing indicators. North Sinai not surveyed.",governorate + survey_year
+02_SDG6/governorate_sdg6_localization_score_2023.csv,CORE SDG6 BENCHMARK,External validation of governorate-level SDG 6/WASH performance,Official MPED/UNDP SDG 6 goal-level score (0-100) for 27 governorates; North Sinai is N/A.,governorate + report_year
+07_Metadata/localization_reports_index.csv,REFERENCE,Governorate-specific target/gap lookup,Index for the 27 Second Edition SDG Localization Reports; detailed report content is not forced into the time-series master.,governorate

@@ -1,0 +1,14 @@
+﻿period,geography,theme,indicator,value,unit,sdg6_alignment,source_url,notes
+2022-06,Egypt,Groundwater inventory,Production wells inventoried,55000,wells,SDG 6.4 / 6.5,https://www.mwri.gov.eg/?p=19239,Approximate number; database classified by ownership and licensing status.
+2022-06,Egypt,Groundwater monitoring,Monitoring wells inventoried,282,wells,SDG 6.4 / 6.5,https://www.mwri.gov.eg/?p=19239,Monitoring-well database.
+2022-06,Egypt,Groundwater agriculture,Cultivated area using groundwater,2.7,million feddans,SDG 6.4,https://www.mwri.gov.eg/?p=19239,Classified by crop type and irrigation method in ministry system.
+2022,New Valley,Smart groundwater management,Wells with remote monitoring/control,19,wells,SDG 6.4 / 6.5,https://www.mwri.gov.eg/?p=19431,Used to monitor safe abstraction and consumption per well.
+2022,New Valley,Renewable-energy groundwater management,Groundwater wells equipped with solar systems,85,wells,SDG 6.4 / sustainability,https://www.mwri.gov.eg/?p=19431,Supporting sustainability indicator; not an official SDG 6 metric.
+2022,Western Desert / Wadi Araba,Groundwater exploration,Exploratory wells drilled,8,wells,SDG 6.5,https://www.mwri.gov.eg/mwritest/?p=20898,2022 achievement.
+2022,Bahariya Oasis,Groundwater rehabilitation,Wells rehabilitated/renewed,3,wells,SDG 6.4 / 6.5,https://www.mwri.gov.eg/mwritest/?p=20898,2022 achievement.
+2022,Matrouh,Rain/groundwater support,Nasho wells implemented,100,wells,SDG 6.4 / 6.5,https://www.mwri.gov.eg/mwritest/?p=20898,As reported in 2022 achievements.
+2022,New Valley & Bahariya Oasis,Solar groundwater operation,Wells prepared for solar operation,46,wells,SDG 6.4 / sustainability,https://www.mwri.gov.eg/mwritest/?p=20898,2022 achievement.
+2025/2026,Siwa Oasis,Groundwater salinity management,Deep wells drilled,12,wells,SDG 6.3 / 6.5,https://www.mwri.gov.eg/?p=35553,Part of Siwa irrigation/drainage rehabilitation.
+2025/2026,Siwa Oasis,Groundwater salinity management,Highly saline shallow wells closed,119,wells,SDG 6.3 / 6.5,https://www.mwri.gov.eg/?p=35553,119 closed out of 219 highly saline shallow wells.
+2025/2026,Siwa Oasis,Irrigation network,Irrigation networks being created,110,km,SDG 6.4,https://www.mwri.gov.eg/?p=35553,Supporting infrastructure.
+2025/2026,Siwa Oasis,Reuse infrastructure,Al-Kaf storage tank capacity,2400,m3,SDG 6.3 / 6.4,https://www.mwri.gov.eg/?p=35553,Tank upgraded for agricultural drainage-water reuse.

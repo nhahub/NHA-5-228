@@ -1,0 +1,11 @@
+﻿item,decision,reason
+Old governorate_analytics_master_join_ready.csv,Replaced,Nonstandard governorate spellings + weak warnings around static 2024 context; rebuilt.
+Old dim_governorate_master.csv,Replaced,Duplicate spellings + Noubaria; rebuilt canonical 27-governorate dimension.
+supplemental_capmas_water_population_unmerged.csv,Excluded,Conflicts with chosen CAPMAS historical water series; no silent reconciliation.
+External package XLSX,Excluded,Duplicate presentation of CSV data.
+FAO AQUASTAT mixed-year irrigation-history file,Excluded,Mostly 2002/2010/2016 observations; unnecessary for current analysis.
+عدد النباتات المنزرعة باستخدام مياه الصرف الصحي المعالج طبقا للمحافظات,Excluded pending metadata,Abrupt scale changes (e.g. single digits to thousands) with no visible unit/definition.
+متوسط الملوحه لكميات مياة الصرف المعاد إستخدامها في الزراعة,Excluded pending metadata,Mixed scales (~1.x vs ~900-1100) imply unit/format changes; unsafe without metadata.
+MWRI 2-row reuse summary,Deduplicated,Key values already represented by MWRI balance/strategy/projects.
+Raw HTML .xls files,Converted then omitted,Analysis-ready CSVs created; raw HTML masquerading as XLS would complicate Python.
+Old README / old QA / separate source registries,Replaced,Consolidated metadata created in final package.

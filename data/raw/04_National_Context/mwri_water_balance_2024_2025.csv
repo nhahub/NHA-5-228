@@ -1,0 +1,12 @@
+﻿period,geography,component_group,indicator,value,unit,sdg6_alignment,source_url,notes
+2024/2025,Egypt,Demand,Total water demand,88.55,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/?p=32895,Official MWRI water balance update published 2026-01-26.
+2024/2025,Egypt,Demand,Agriculture,68.1,billion m3/year,SDG 6.4,https://www.mwri.gov.eg/?p=32895,Sectoral water demand.
+2024/2025,Egypt,Demand,Drinking water,12.45,billion m3/year,SDG 6.1 / 6.4,https://www.mwri.gov.eg/?p=32895,Sectoral water demand.
+2024/2025,Egypt,Demand,Industry,5.5,billion m3/year,SDG 6.4,https://www.mwri.gov.eg/?p=32895,Sectoral water demand.
+2024/2025,Egypt,Demand,Other uses,2.5,billion m3/year,SDG 6.4,https://www.mwri.gov.eg/?p=32895,Sectoral water demand.
+2024/2025,Egypt,Available source,Reported total available sources,65.35,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/?p=32895,"MWRI text calls the aggregate renewable sources, while one listed component is deep non-renewable groundwater; preserve source wording with caution."
+2024/2025,Egypt,Available source,Nile water,55.5,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/?p=32895,Official source component.
+2024/2025,Egypt,Available source,Desalinated seawater,0.65,billion m3/year,SDG 6.4,https://www.mwri.gov.eg/?p=32895,Official source component.
+2024/2025,Egypt,Available source,Rainfall,1.3,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/?p=32895,Official source component.
+2024/2025,Egypt,Available source,Deep groundwater (non-renewable),7.9,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/?p=32895,Official source component; non-renewable.
+2024/2025,Egypt,Reuse,Water reused to bridge the gap,23.2,billion m3/year,SDG 6.3 / 6.4,https://www.mwri.gov.eg/?p=32895,MWRI states this amount is reused annually to bridge the difference between demand and reported sources.

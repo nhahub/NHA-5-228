@@ -1,0 +1,5 @@
+﻿reference_year,fiscal_year,provider,produced_mcm,consumed_mcm,station_count,grain,usage_note,verified_official_table_url,provider_is_total,production_share_of_all_providers_pct,provider_gap_mcm,provider_gap_rate_pct
+2024,2023/2024,Holding Company for Water and Sewage (HCWW),9404.6,6987.6,2755,provider-level,"official published provider total, not governorate-summed reported water",https://censusinfo.capmas.gov.eg/metadata-en-v4.2/index.php/catalog/811/download/2397,False,81.2731,2417.0,25.7
+2024,2023/2024,Suez Canal Authority (SCA),93.0,68.5,4,provider-level,Separate non-HCWW provider,https://censusinfo.capmas.gov.eg/metadata-en-v4.2/index.php/catalog/811/download/2397,False,0.8037,24.5,26.34
+2024,2023/2024,New Urban Communities Authority (NUCA),2074.0,2074.0,36,provider-level,Separate non-HCWW provider,https://censusinfo.capmas.gov.eg/metadata-en-v4.2/index.php/catalog/811/download/2397,False,17.9232,0.0,0.0
+2024,2023/2024,All providers total,11571.6,9130.1,2795,national all-providers,Sum of providers; DO NOT compare with HCWW-only governorate sum,https://censusinfo.capmas.gov.eg/metadata-en-v4.2/index.php/catalog/811/download/2397,True,100.0,2441.5,21.1

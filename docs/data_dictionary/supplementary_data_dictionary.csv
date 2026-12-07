@@ -1,0 +1,15 @@
+﻿dataset,field,definition,unit,grain,notes
+fact_wash_household_survey_2021,survey_year,Year of the household survey,year,governorate x survey year,EFHS 2021 only; cross-sectional snapshot.
+fact_wash_household_survey_2021,governorate,Governorate name,text,governorate,27 listed; 26 included. North Sinai is unavailable.
+fact_wash_household_survey_2021,improved_drinking_water_source_pct,Households using an improved drinking-water source,%,governorate x 2021,Not the same as safely managed drinking water.
+fact_wash_household_survey_2021,improved_non_shared_toilet_facility_pct,"Households with an improved, non-shared toilet facility",%,governorate x 2021,Not the same as safely managed sanitation.
+fact_wash_household_survey_2021,handwashing_soap_and_water_pct,Households with soap and water at an observed handwashing location,%,governorate x 2021,Denominator is households with handwashing location observed.
+fact_wash_household_survey_2021,households_sample_n,Survey household sample count,households,governorate x 2021,Use as survey sample context.
+fact_wash_household_survey_2021,handwashing_location_observed_n,Households with an observed handwashing location,households,governorate x 2021,Relevant denominator for handwashing indicator.
+fact_wash_household_survey_2021,survey_included,Whether the governorate has an included survey estimate,0/1,governorate x 2021,"North Sinai is unavailable; keep blank estimates, not zero."
+fact_sdg6_localization_2023,official_sdg6_localization_score_2023,Official localized Goal 6 benchmark score,score (0–100),governorate x 2023,Separate from household WASH; 26 scores available.
+fact_agricultural_drainage_reuse_national_2018_2023,year,Calendar year of the national agricultural drainage-water reuse observation,year,Egypt x calendar year,Active project output includes 2018–2023 only; no 2024 value in selected source extract.
+fact_agricultural_drainage_reuse_national_2018_2023,agricultural_drainage_reuse_mcm,National agricultural drainage water reused,MCM,Egypt x calendar year,CAPMAS source; not governorate-level.
+fact_agricultural_drainage_reuse_national_2018_2023,source,Publishing source,text,Egypt x calendar year,CAPMAS.
+fact_agricultural_drainage_reuse_national_2018_2023,source_url,Source link,URL,Egypt x calendar year,Preserve source provenance.
+fact_agricultural_drainage_reuse_national_2018_2023,note,Source note,text,Egypt x calendar year,National total; never allocate to governorates.

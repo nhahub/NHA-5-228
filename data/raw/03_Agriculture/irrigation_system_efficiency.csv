@@ -1,0 +1,41 @@
+﻿year,crop_group,irrigation_system,irrigation_efficiency_percent,source,source_url
+2019,Fruit,Sprinkler,96,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2020,Fruit,Sprinkler,86,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2021,Fruit,Sprinkler,89.2,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2022,Fruit,Sprinkler,89.2,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2023,Fruit,Sprinkler,89.7,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2019,Fruit,Drip,90,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2020,Fruit,Drip,79,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2021,Fruit,Drip,82.2,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2022,Fruit,Drip,82.2,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2023,Fruit,Drip,82.6,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7218
+2019,Winter crops,Sprinkler,79,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2020,Winter crops,Sprinkler,79,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2021,Winter crops,Sprinkler,76.1,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2022,Winter crops,Sprinkler,75.2,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2023,Winter crops,Sprinkler,76.8,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2019,Winter crops,Drip,72,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2020,Winter crops,Drip,72,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2021,Winter crops,Drip,62.5,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2022,Winter crops,Drip,63.5,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2023,Winter crops,Drip,65,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7219
+2019,Summer crops,Sprinkler,84,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2020,Summer crops,Sprinkler,83,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2021,Summer crops,Sprinkler,77.7,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2022,Summer crops,Sprinkler,77,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2023,Summer crops,Sprinkler,83.6,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2019,Summer crops,Drip,78,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2020,Summer crops,Drip,72,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2021,Summer crops,Drip,67.2,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2022,Summer crops,Drip,66.5,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2023,Summer crops,Drip,72.8,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7220
+2019,Nile crops,Sprinkler,89,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221
+2020,Nile crops,Sprinkler,73,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221
+2021,Nile crops,Sprinkler,78.4,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221
+2022,Nile crops,Sprinkler,77.3,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221
+2023,Nile crops,Sprinkler,70.8,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221
+2019,Nile crops,Drip,81,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221
+2020,Nile crops,Drip,64,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221
+2021,Nile crops,Drip,68.6,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221
+2022,Nile crops,Drip,68.3,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221
+2023,Nile crops,Drip,65.7,CAPMAS,https://www.capmas.gov.eg/data/mainSubject/1/subSubject/16/data-visualization/7221

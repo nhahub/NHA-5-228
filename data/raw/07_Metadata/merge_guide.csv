@@ -1,0 +1,13 @@
+﻿left_dataset,right_dataset,join_key,join_type,status,notes
+governorate_water_panel.csv,governorate_agriculture_panel.csv,governorate + reference_year=year,LEFT,Already built in governorate_analysis_master.csv,2024 water has no 2024 agriculture in supplied data.
+governorate_analysis_master.csv,dim_governorate.csv,governorate,LEFT,Already built,Population is static 2024; climate is normal/context.
+lake WQI,lake monitoring,lake + year,LEFT,Already built,Some monitoring values are unavailable.
+wastewater treatment,wastewater station count,fiscal_year,LEFT,Already built,Treatment ratios are derived from same source family.
+treated_wastewater_forestry_modern.csv,forestry_reuse_area_modern.csv,governorate + fiscal_year,OPTIONAL,Safe key; not premerged,"Quantity unit not exposed, so keep any ratio labeled as source-unit/feddan."
+historical forestry reuse,modern forestry reuse,DO NOT CONCATENATE,NO,Methodology conflict,At least one overlapping governorate differs; modern methodology is preferred for overlap.
+National datasets,Governorate datasets,NONE,DO NOT MERGE,Keep separate,Never broadcast Egypt-level indicators to governorates.
+HCWW case studies,Governorate ranking,NONE,DO NOT MERGE,Supporting only,Different dates/scopes.
+governorate_water_panel.csv,governorate_population_2018_2024.csv,governorate + reference_year=year,LEFT,Already built in governorate_analysis_master.csv,"Population is CAPMAS estimate at 1 January of reference year; 2018 governorate values are rounded to nearest 1,000."
+governorate_analysis_master.csv,governorate_wash_2021.csv,governorate where reference_year=2021,LEFT,Already built only on 2021 rows,WASH is cross-sectional. Do not repeat 2021 values across other years. North Sinai was not surveyed.
+governorate_analysis_master.csv,governorate_sdg6_localization_score_2023.csv,governorate; populated only where reference_year=2021,LEFT,Already built in master,"Official score is a WASH-oriented SDG 6 benchmark, not a yearly time-series measure; it is intentionally not repeated across all years."
+governorate_analysis_master.csv,27 detailed localization reports,NONE,DO NOT BULK MERGE,Reference only,Reports contain indicator-specific targets/gaps/ranks with different indicator years. Extract only when a specific target or recommendation is needed.

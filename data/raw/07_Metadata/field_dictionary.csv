@@ -1,0 +1,14 @@
+﻿file,field,definition,unit_or_note
+governorate_analysis_master.csv,reference_year,Ending/reference calendar year used to align water with agriculture when available.,year
+governorate_analysis_master.csv,water_gap_mcm,Produced water minus consumed water.,million m3
+governorate_analysis_master.csv,calculated_water_loss_percentage,(Produced - Consumed) / Produced * 100.,percent
+governorate_analysis_master.csv,population_2024_01_01,Static 2024 population context.,Do not treat as historical population.
+governorate_agriculture_panel.csv,well_density_per_1000_cultivated_feddans,well_count / cultivated_area * 1000.,wells per 1000 feddans
+lake_water_quality_panel.csv,water_quality_index_march,Lake water-quality index reported for March.,index
+wastewater_national_panel.csv,treated_to_collected_percent,treated / collected * 100.,percent
+governorate_analysis_master.csv,population_estimate,CAPMAS governorate population estimate matched to row reference year.,"persons; 2018 rows are rounded to nearest 1,000 in source"
+governorate_analysis_master.csv,efhs_improved_drinking_water_source_pct,"Percentage of surveyed households with an improved drinking-water source, EFHS 2021.","percent; proxy only, not official safely-managed SDG 6.1.1"
+governorate_analysis_master.csv,efhs_improved_non_shared_toilet_pct,"Percentage of surveyed households with an improved, non-shared toilet facility, EFHS 2021.","percent; proxy only, not official safely-managed SDG 6.2.1"
+governorate_analysis_master.csv,efhs_handwashing_soap_water_pct,"Among observed handwashing locations, percentage with soap and water, EFHS 2021.",percent
+governorate_analysis_master.csv,official_sdg6_localization_score_2023,Official MPED/UNDP composite score for SDG 6 at governorate level.,0-100; WASH-oriented goal score; populated only on 2021 rows to align with Goal 6 input data.
+governorate_analysis_master.csv,official_sdg6_localization_score_status,Availability status of the official SDG 6 localization score.,North Sinai is N/A in the official summary due to unavailable required Goal 6 input data.

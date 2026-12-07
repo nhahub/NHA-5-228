@@ -1,0 +1,8 @@
+﻿feature,definition,unit,calculation,usage_rule,grain,source_file
+previous_year_population_estimate,Population estimate for the previous year,persons,Previous published estimate in the same governorate,2018 uses CAPMAS January 2017,Governorate x reference year,data/raw/06_Dimensions/governorate_population_2018_2024.csv
+population_yoy_change_persons,Annual change in population estimate,persons,Current population - previous population,2018 figures are rounded; census revisions may affect comparison,Governorate x reference year,data/raw/06_Dimensions/governorate_population_2018_2024.csv
+population_yoy_growth_pct,Annual population growth rate,%,100 x (current - previous) / previous,"Descriptive change in estimates, not a causal demand measure",Governorate x reference year,data/raw/06_Dimensions/governorate_population_2018_2024.csv
+population_2018_base,Published population estimate in 2018,persons,Governorate-specific 2018 value,2018 base is rounded to nearest thousand,Governorate x reference year,data/raw/06_Dimensions/governorate_population_2018_2024.csv
+population_change_since_2018_persons,Absolute change from 2018,persons,Current population - 2018 base,Zero in 2018 by definition,Governorate x reference year,data/raw/06_Dimensions/governorate_population_2018_2024.csv
+population_growth_since_2018_pct,Cumulative change from 2018,%,100 x (current / 2018 base - 1),Descriptive only; not proof of water shortage,Governorate x reference year,data/raw/06_Dimensions/governorate_population_2018_2024.csv
+population_index_2018_100,Population indexed to 2018 = 100,index,100 x current / 2018 base,2018 is 100 by definition,Governorate x reference year,data/raw/06_Dimensions/governorate_population_2018_2024.csv

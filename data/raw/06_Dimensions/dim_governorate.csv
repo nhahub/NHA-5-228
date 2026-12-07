@@ -1,0 +1,28 @@
+﻿governorate,latitude,longitude,population_2024_01_01,mean_temperature_c_climate_normal,mean_annual_precipitation_mm_climate_normal,population_reference_date,climate_note
+Cairo,30.0444,31.2357,10299821,,,2024-01-01,Climate normal/context only; not annual observed weather.
+Alexandria,31.2001,29.9187,5573808,20.2,15.5,2024-01-01,Climate normal/context only; not annual observed weather.
+Port Said,31.2653,32.3019,793976,20,93,2024-01-01,Climate normal/context only; not annual observed weather.
+Suez,29.9668,32.5498,797045,,,2024-01-01,Climate normal/context only; not annual observed weather.
+Damietta,31.4175,31.8144,1626063,20.2,104.3,2024-01-01,Climate normal/context only; not annual observed weather.
+Dakahlia,31.0409,31.3785,7086788,20.9,54,2024-01-01,Climate normal/context only; not annual observed weather.
+Sharkia,30.5877,31.502,7961136,20.7,20,2024-01-01,Climate normal/context only; not annual observed weather.
+Qalyubia,30.4667,31.1833,6175627,21.1,22.6,2024-01-01,Climate normal/context only; not annual observed weather.
+Kafr El Sheikh,31.1107,30.9388,3740624,19.2,67,2024-01-01,Climate normal/context only; not annual observed weather.
+Gharbia,30.7865,31.0004,5468353,20.4,51,2024-01-01,Climate normal/context only; not annual observed weather.
+Menoufia,30.5536,30.9988,4767510,21.2,34.2,2024-01-01,Climate normal/context only; not annual observed weather.
+Beheira,31.0395,30.467,6927724,20.7,93.6,2024-01-01,Climate normal/context only; not annual observed weather.
+Ismailia,30.5965,32.2715,1464224,20.7,38,2024-01-01,Climate normal/context only; not annual observed weather.
+Giza,30.0131,31.2089,9578680,20.5,19,2024-01-01,Climate normal/context only; not annual observed weather.
+Beni Suef,29.0661,31.0994,3624142,21.5,8,2024-01-01,Climate normal/context only; not annual observed weather.
+Fayoum,29.3084,30.8428,4115608,22,13.7,2024-01-01,Climate normal/context only; not annual observed weather.
+Minya,28.1099,30.7503,6398400,21.1,4,2024-01-01,Climate normal/context only; not annual observed weather.
+Assiut,27.1809,31.1837,5112926,22.9,0,2024-01-01,Climate normal/context only; not annual observed weather.
+Sohag,26.5569,31.6948,5783044,22.9,0,2024-01-01,Climate normal/context only; not annual observed weather.
+Qena,26.1551,32.716,3674412,24.9,5.2,2024-01-01,Climate normal/context only; not annual observed weather.
+Aswan,24.0889,32.8998,1670122,26.9,1,2024-01-01,Climate normal/context only; not annual observed weather.
+Luxor,25.6872,32.6396,1412746,,,2024-01-01,Climate normal/context only; not annual observed weather.
+Red Sea,27.2579,33.8116,406195,,,2024-01-01,Climate normal/context only; not annual observed weather.
+New Valley,25.444,30.55,268834,,,2024-01-01,Climate normal/context only; not annual observed weather.
+Matrouh,31.3543,27.2373,557193,,,2024-01-01,Climate normal/context only; not annual observed weather.
+North Sinai,31.0409,33.378,512110,,,2024-01-01,Climate normal/context only; not annual observed weather.
+South Sinai,28.537,33.455,117388,,,2024-01-01,Climate normal/context only; not annual observed weather.

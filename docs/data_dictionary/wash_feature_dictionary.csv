@@ -1,0 +1,12 @@
+﻿feature,definition,unit,calculation,usage_rule,grain
+survey_year,Year of the household survey,year,EFHS 2021,Cross-sectional snapshot only,Governorate x 2021 survey
+governorate,Governorate name,text,Source governorate label,One row per listed governorate,Governorate x 2021 survey
+improved_drinking_water_source_pct,Households using an improved drinking-water source,%,Published EFHS 2021 estimate,Not the same as safely managed drinking water,Governorate x 2021 survey
+improved_non_shared_toilet_facility_pct,"Households with an improved, non-shared toilet facility",%,Published EFHS 2021 estimate,Not the same as safely managed sanitation,Governorate x 2021 survey
+handwashing_soap_and_water_pct,Households with soap and water at an observed handwashing location,%,Published EFHS 2021 estimate,Denominator is households with an observed handwashing location,Governorate x 2021 survey
+households_sample_n,Household sample count,households,Published EFHS 2021 sample count,Use as survey sample context,Governorate x 2021 survey
+handwashing_location_observed_n,Households with an observed handwashing location,households,Published EFHS 2021 observed count,Relevant denominator for handwashing indicator,Governorate x 2021 survey
+survey_included,Whether the governorate has an included 2021 estimate,0/1,Published source coverage flag,North Sinai is unavailable; do not replace with zero,Governorate x 2021 survey
+sdg6_role,Source note describing intended use,text,Published/source metadata,WASH proxy indicators are not official safely-managed SDG indicators,Governorate x 2021 survey
+source,Source table name,text,Published source metadata,Keep source attribution,Governorate x 2021 survey
+source_url,Source URL,URL,Published source metadata,Keep source attribution,Governorate x 2021 survey

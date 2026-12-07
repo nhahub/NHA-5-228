@@ -1,0 +1,7 @@
+﻿check,result,expected,status
+Main master rows,189,189,PASS
+Annual population rows,189,189,PASS
+2018 population rounded-row sum minus published rounded total,2000,Small rounding difference allowed,PASS
+2022 population sum from current governorate estimates,102878749,Internal sum,PASS
+WASH surveyed governorates,26,26,PASS
+WASH values outside 2021 master rows,0,0,PASS

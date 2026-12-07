@@ -1,0 +1,190 @@
+﻿governorate,reference_year,population_estimate,population_reference_date,population_precision_note,population_precision_note_source,population_source_url,previous_year_population_estimate,population_yoy_change_persons,population_yoy_growth_pct,population_2018_base,population_change_since_2018_persons,population_growth_since_2018_pct,population_index_2018_100
+Alexandria,2018,5226000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,4986427,239573,4.8045,5226000,0,0.0,100.0
+Alexandria,2019,5299718,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,5226000,73718,1.4106,5226000,73718,1.4106,101.4106
+Alexandria,2020,5367319,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,5299718,67601,1.2756,5226000,141319,2.7042,102.7042
+Alexandria,2021,5427653,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,5367319,60334,1.1241,5226000,201653,3.8586,103.8586
+Alexandria,2022,5469480,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,5427653,41827,0.7706,5226000,243480,4.659,104.659
+Alexandria,2023,5523511,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,5469480,54031,0.9879,5226000,297511,5.6929,105.6929
+Alexandria,2024,5573808,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,5523511,50297,0.9106,5226000,347808,6.6553,106.6553
+Assiut,2018,4472000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,4482464,-10464,-0.2334,4472000,0,0.0,100.0
+Assiut,2019,4587577,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,4472000,115577,2.5845,4472000,115577,2.5845,102.5845
+Assiut,2020,4697873,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,4587577,110296,2.4042,4472000,225873,5.0508,105.0508
+Assiut,2021,4801253,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,4697873,103380,2.2006,4472000,329253,7.3625,107.3625
+Assiut,2022,4903763,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,4801253,102510,2.1351,4472000,431763,9.6548,109.6548
+Assiut,2023,5011815,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,4903763,108052,2.2035,4472000,539815,12.071,112.071
+Assiut,2024,5112926,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,5011815,101111,2.0175,4472000,640926,14.332,114.332
+Aswan,2018,1501000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,1501710,-710,-0.0473,1501000,0,0.0,100.0
+Aswan,2019,1532400,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,1501000,31400,2.0919,1501000,31400,2.0919,102.0919
+Aswan,2020,1562683,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,1532400,30283,1.9762,1501000,61683,4.1095,104.1095
+Aswan,2021,1590898,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,1562683,28215,1.8055,1501000,89898,5.9892,105.9892
+Aswan,2022,1614967,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,1590898,24069,1.5129,1501000,113967,7.5927,107.5927
+Aswan,2023,1643211,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,1614967,28244,1.7489,1501000,142211,9.4744,109.4744
+Aswan,2024,1670122,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,1643211,26911,1.6377,1501000,169122,11.2673,111.2673
+Beheira,2018,6277000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,6107723,169277,2.7715,6277000,0,0.0,100.0
+Beheira,2019,6404210,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,6277000,127210,2.0266,6277000,127210,2.0266,102.0266
+Beheira,2020,6525851,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,6404210,121641,1.8994,6277000,248851,3.9645,103.9645
+Beheira,2021,6635993,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,6525851,110142,1.6878,6277000,358993,5.7192,105.7192
+Beheira,2022,6723269,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,6635993,87276,1.3152,6277000,446269,7.1096,107.1096
+Beheira,2023,6830189,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,6723269,106920,1.5903,6277000,553189,8.813,108.813
+Beheira,2024,6927724,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,6830189,97535,1.428,6277000,650724,10.3668,110.3668
+Beni Suef,2018,3214000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,3030017,183983,6.072,3214000,0,0.0,100.0
+Beni Suef,2019,3288219,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,3214000,74219,2.3092,3214000,74219,2.3092,102.3092
+Beni Suef,2020,3361034,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,3288219,72815,2.2144,3214000,147034,4.5748,104.5748
+Beni Suef,2021,3429703,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,3361034,68669,2.0431,3214000,215703,6.7114,106.7114
+Beni Suef,2022,3492903,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,3429703,63200,1.8427,3214000,278903,8.6778,108.6778
+Beni Suef,2023,3561639,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,3492903,68736,1.9679,3214000,347639,10.8164,110.8164
+Beni Suef,2024,3624142,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,3561639,62503,1.7549,3214000,410142,12.7611,112.7611
+Cairo,2018,9655000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,9598369,56631,0.59,9655000,0,0.0,100.0
+Cairo,2019,9788739,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,9655000,133739,1.3852,9655000,133739,1.3852,101.3852
+Cairo,2020,9908788,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,9788739,120049,1.2264,9655000,253788,2.6286,102.6286
+Cairo,2021,10025657,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,9908788,116869,1.1794,9655000,370657,3.839,103.839
+Cairo,2022,10100166,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,10025657,74509,0.7432,9655000,445166,4.6107,104.6107
+Cairo,2023,10203693,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,10100166,103527,1.025,9655000,548693,5.683,105.683
+Cairo,2024,10299821,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,10203693,96128,0.9421,9655000,644821,6.6786,106.6786
+Dakahlia,2018,6577000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,6192383,384617,6.2111,6577000,0,0.0,100.0
+Dakahlia,2019,6679368,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,6577000,102368,1.5565,6577000,102368,1.5565,101.5565
+Dakahlia,2020,6776720,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,6679368,97352,1.4575,6577000,199720,3.0366,103.0366
+Dakahlia,2021,6862389,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,6776720,85669,1.2642,6577000,285389,4.3392,104.3392
+Dakahlia,2022,6930797,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,6862389,68408,0.9969,6577000,353797,5.3793,105.3793
+Dakahlia,2023,7013271,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,6930797,82474,1.19,6577000,436271,6.6333,106.6333
+Dakahlia,2024,7086788,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,7013271,73517,1.0483,6577000,509788,7.7511,107.7511
+Damietta,2018,1516000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,1387623,128377,9.2516,1516000,0,0.0,100.0
+Damietta,2019,1539075,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,1516000,23075,1.5221,1516000,23075,1.5221,101.5221
+Damietta,2020,1560475,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,1539075,21400,1.3904,1516000,44475,2.9337,102.9337
+Damietta,2021,1578983,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,1560475,18508,1.186,1516000,62983,4.1546,104.1546
+Damietta,2022,1593610,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,1578983,14627,0.9264,1516000,77610,5.1194,105.1194
+Damietta,2023,1610586,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,1593610,16976,1.0653,1516000,94586,6.2392,106.2392
+Damietta,2024,1626063,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,1610586,15477,0.961,1516000,110063,7.2601,107.2601
+Fayoum,2018,3666000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,3362880,303120,9.0137,3666000,0,0.0,100.0
+Fayoum,2019,3747942,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,3666000,81942,2.2352,3666000,81942,2.2352,102.2352
+Fayoum,2020,3822836,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,3747942,74894,1.9983,3666000,156836,4.2781,104.2781
+Fayoum,2021,3897601,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,3822836,74765,1.9557,3666000,231601,6.3175,106.3175
+Fayoum,2022,3970083,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,3897601,72482,1.8597,3666000,304083,8.2947,108.2947
+Fayoum,2023,4047387,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,3970083,77304,1.9472,3666000,381387,10.4034,110.4034
+Fayoum,2024,4115608,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,4047387,68221,1.6856,3666000,449608,12.2643,112.2643
+Gharbia,2018,5066000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,4947625,118375,2.3926,5066000,0,0.0,100.0
+Gharbia,2019,5146411,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,5066000,80411,1.5873,5066000,80411,1.5873,101.5873
+Gharbia,2020,5221871,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,5146411,75460,1.4663,5066000,155871,3.0768,103.0768
+Gharbia,2021,5288346,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,5221871,66475,1.273,5066000,222346,4.389,104.389
+Gharbia,2022,5343756,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,5288346,55410,1.0478,5066000,277756,5.4827,105.4827
+Gharbia,2023,5409714,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,5343756,65958,1.2343,5066000,343714,6.7847,106.7847
+Gharbia,2024,5468353,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,5409714,58639,1.084,5066000,402353,7.9422,107.9422
+Giza,2018,8759000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,7940863,818137,10.3029,8759000,0,0.0,100.0
+Giza,2019,8915164,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,8759000,156164,1.7829,8759000,156164,1.7829,101.7829
+Giza,2020,9066784,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,8915164,151620,1.7007,8759000,307784,3.5139,103.5139
+Giza,2021,9203400,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,9066784,136616,1.5068,8759000,444400,5.0736,105.0736
+Giza,2022,9323196,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,9203400,119796,1.3016,8759000,564196,6.4413,106.4413
+Giza,2023,9456137,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,9323196,132941,1.4259,8759000,697137,7.9591,107.9591
+Giza,2024,9578680,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,9456137,122543,1.2959,8759000,819680,9.3581,109.3581
+Ismailia,2018,1325000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,1239761,85239,6.8754,1325000,0,0.0,100.0
+Ismailia,2019,1352548,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,1325000,27548,2.0791,1325000,27548,2.0791,102.0791
+Ismailia,2020,1377589,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,1352548,25041,1.8514,1325000,52589,3.969,103.969
+Ismailia,2021,1400275,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,1377589,22686,1.6468,1325000,75275,5.6811,105.6811
+Ismailia,2022,1419631,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,1400275,19356,1.3823,1325000,94631,7.142,107.142
+Ismailia,2023,1442402,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,1419631,22771,1.604,1325000,117402,8.8605,108.8605
+Ismailia,2024,1464224,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,1442402,21822,1.5129,1325000,139224,10.5075,110.5075
+Kafr El Sheikh,2018,3414000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,3322315,91685,2.7597,3414000,0,0.0,100.0
+Kafr El Sheikh,2019,3478267,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,3414000,64267,1.8825,3414000,64267,1.8825,101.8825
+Kafr El Sheikh,2020,3549342,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,3478267,71075,2.0434,3414000,135342,3.9643,103.9643
+Kafr El Sheikh,2021,3600635,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,3549342,51293,1.4451,3414000,186635,5.4668,105.4668
+Kafr El Sheikh,2022,3645111,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,3600635,44476,1.2352,3414000,231111,6.7695,106.7695
+Kafr El Sheikh,2023,3695336,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,3645111,50225,1.3779,3414000,281336,8.2407,108.2407
+Kafr El Sheikh,2024,3740624,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,3695336,45288,1.2255,3414000,326624,9.5672,109.5672
+Luxor,2018,1270000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,1200865,69135,5.7571,1270000,0,0.0,100.0
+Luxor,2019,1296540,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,1270000,26540,2.0898,1270000,26540,2.0898,102.0898
+Luxor,2020,1322511,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,1296540,25971,2.0031,1270000,52511,4.1347,104.1347
+Luxor,2021,1345588,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,1322511,23077,1.7449,1270000,75588,5.9518,105.9518
+Luxor,2022,1364640,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,1345588,19052,1.4159,1270000,94640,7.452,107.452
+Luxor,2023,1388666,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,1364640,24026,1.7606,1270000,118666,9.3438,109.3438
+Luxor,2024,1412746,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,1388666,24080,1.734,1270000,142746,11.2398,111.2398
+Matrouh,2018,441000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,488985,-47985,-9.8132,441000,0,0.0,100.0
+Matrouh,2019,461847,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,441000,20847,4.7272,441000,20847,4.7272,104.7272
+Matrouh,2020,481718,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,461847,19871,4.3025,441000,40718,9.2331,109.2331
+Matrouh,2021,503270,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,481718,21552,4.474,441000,62270,14.1202,114.1202
+Matrouh,2022,520459,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,503270,17189,3.4155,441000,79459,18.0179,118.0179
+Matrouh,2023,538546,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,520459,18087,3.4752,441000,97546,22.1193,122.1193
+Matrouh,2024,557193,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,538546,18647,3.4625,441000,116193,26.3476,126.3476
+Menoufia,2018,4366000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,4125932,240068,5.8185,4366000,0,0.0,100.0
+Menoufia,2019,4441717,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,4366000,75717,1.7342,4366000,75717,1.7342,101.7342
+Menoufia,2020,4514271,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,4441717,72554,1.6335,4366000,148271,3.396,103.396
+Menoufia,2021,4581813,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,4514271,67542,1.4962,4366000,215813,4.943,104.943
+Menoufia,2022,4640003,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,4581813,58190,1.27,4366000,274003,6.2758,106.2758
+Menoufia,2023,4707584,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,4640003,67581,1.4565,4366000,341584,7.8237,107.8237
+Menoufia,2024,4767510,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,4707584,59926,1.273,4366000,401510,9.1963,109.1963
+Minya,2018,5607000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,5460399,146601,2.6848,5607000,0,0.0,100.0
+Minya,2019,5745212,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,5607000,138212,2.465,5607000,138212,2.465,102.465
+Minya,2020,5879725,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,5745212,134513,2.3413,5607000,272725,4.864,104.864
+Minya,2021,6022624,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,5879725,142899,2.4304,5607000,415624,7.4126,107.4126
+Minya,2022,6148074,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,6022624,125450,2.083,5607000,541074,9.65,109.65
+Minya,2023,6279035,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,6148074,130961,2.1301,5607000,672035,11.9856,111.9856
+Minya,2024,6398400,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,6279035,119365,1.901,5607000,791400,14.1145,114.1145
+New Valley,2018,245000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,235797,9203,3.9029,245000,0,0.0,100.0
+New Valley,2019,249399,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,245000,4399,1.7955,245000,4399,1.7955,101.7955
+New Valley,2020,253593,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,249399,4194,1.6816,245000,8593,3.5073,103.5073
+New Valley,2021,257721,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,253593,4128,1.6278,245000,12721,5.1922,105.1922
+New Valley,2022,261167,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,257721,3446,1.3371,245000,16167,6.5988,106.5988
+New Valley,2023,265003,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,261167,3836,1.4688,245000,20003,8.1645,108.1645
+New Valley,2024,268834,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,265003,3831,1.4456,245000,23834,9.7282,109.7282
+North Sinai,2018,457000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,455155,1845,0.4054,457000,0,0.0,100.0
+North Sinai,2019,463975,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,457000,6975,1.5263,457000,6975,1.5263,101.5263
+North Sinai,2020,470707,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,463975,6732,1.4509,457000,13707,2.9993,102.9993
+North Sinai,2021,478202,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,470707,7495,1.5923,457000,21202,4.6394,104.6394
+North Sinai,2022,496386,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,478202,18184,3.8026,457000,39386,8.6184,108.6184
+North Sinai,2023,504201,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,496386,7815,1.5744,457000,47201,10.3284,110.3284
+North Sinai,2024,512110,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,504201,7909,1.5686,457000,55110,12.0591,112.0591
+Port Said,2018,757000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,689529,67471,9.7851,757000,0,0.0,100.0
+Port Said,2019,764499,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,757000,7499,0.9906,757000,7499,0.9906,100.9906
+Port Said,2020,772299,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,764499,7800,1.0203,757000,15299,2.021,102.021
+Port Said,2021,778834,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,772299,6535,0.8462,757000,21834,2.8843,102.8843
+Port Said,2022,783433,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,778834,4599,0.5905,757000,26433,3.4918,103.4918
+Port Said,2023,789241,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,783433,5808,0.7414,757000,32241,4.259,104.259
+Port Said,2024,793976,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,789241,4735,0.5999,757000,36976,4.8845,104.8845
+Qalyubia,2018,5703000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,5322627,380373,7.1463,5703000,0,0.0,100.0
+Qalyubia,2019,5792066,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,5703000,89066,1.5617,5703000,89066,1.5617,101.5617
+Qalyubia,2020,5878030,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,5792066,85964,1.4842,5703000,175030,3.0691,103.0691
+Qalyubia,2021,5954132,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,5878030,76102,1.2947,5703000,251132,4.4035,104.4035
+Qalyubia,2022,6024438,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,5954132,70306,1.1808,5703000,321438,5.6363,105.6363
+Qalyubia,2023,6103039,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,6024438,78601,1.3047,5703000,400039,7.0145,107.0145
+Qalyubia,2024,6175627,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,6103039,72588,1.1894,5703000,472627,8.2873,108.2873
+Qena,2018,3224000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,3210020,13980,0.4355,3224000,0,0.0,100.0
+Qena,2019,3302894,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,3224000,78894,2.4471,3224000,78894,2.4471,102.4471
+Qena,2020,3380264,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,3302894,77370,2.3425,3224000,156264,4.8469,104.8469
+Qena,2021,3463537,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,3380264,83273,2.4635,3224000,239537,7.4298,107.4298
+Qena,2022,3531018,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,3463537,67481,1.9483,3224000,307018,9.5229,109.5229
+Qena,2023,3605518,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,3531018,74500,2.1099,3224000,381518,11.8337,111.8337
+Qena,2024,3674412,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,3605518,68894,1.9108,3224000,450412,13.9706,113.9706
+Red Sea,2018,366000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,362277,3723,1.0277,366000,0,0.0,100.0
+Red Sea,2019,372862,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,366000,6862,1.8749,366000,6862,1.8749,101.8749
+Red Sea,2020,380184,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,372862,7322,1.9637,366000,14184,3.8754,103.8754
+Red Sea,2021,387487,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,380184,7303,1.9209,366000,21487,5.8708,105.8708
+Red Sea,2022,393551,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,387487,6064,1.565,366000,27551,7.5276,107.5276
+Red Sea,2023,400069,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,393551,6518,1.6562,366000,34069,9.3085,109.3085
+Red Sea,2024,406195,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,400069,6126,1.5312,366000,40195,10.9822,110.9822
+Sharkia,2018,7270000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,6791460,478540,7.0462,7270000,0,0.0,100.0
+Sharkia,2019,7401700,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,7270000,131700,1.8116,7270000,131700,1.8116,101.8116
+Sharkia,2020,7527747,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,7401700,126047,1.7029,7270000,257747,3.5454,103.5454
+Sharkia,2021,7642689,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,7527747,114942,1.5269,7270000,372689,5.1264,105.1264
+Sharkia,2022,7744815,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,7642689,102126,1.3363,7270000,474815,6.5312,106.5312
+Sharkia,2023,7859068,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,7744815,114253,1.4752,7270000,589068,8.1027,108.1027
+Sharkia,2024,7961136,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,7859068,102068,1.2987,7270000,691136,9.5067,109.5067
+Sohag,2018,5063000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,4862798,200202,4.117,5063000,0,0.0,100.0
+Sohag,2019,5193052,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,5063000,130052,2.5687,5063000,130052,2.5687,102.5687
+Sohag,2020,5320001,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,5193052,126949,2.4446,5063000,257001,5.0761,105.0761
+Sohag,2021,5439396,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,5320001,119395,2.2443,5063000,376396,7.4342,107.4342
+Sohag,2022,5547268,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,5439396,107872,1.9832,5063000,484268,9.5648,109.5648
+Sohag,2023,5669652,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,5547268,122384,2.2062,5063000,606652,11.9821,111.9821
+Sohag,2024,5783044,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,5669652,113392,2.0,5063000,720044,14.2217,114.2217
+South Sinai,2018,104000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,172570,-68570,-39.7346,104000,0,0.0,100.0
+South Sinai,2019,105953,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,104000,1953,1.8779,104000,1953,1.8779,101.8779
+South Sinai,2020,107916,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,105953,1963,1.8527,104000,3916,3.7654,103.7654
+South Sinai,2021,109976,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,107916,2060,1.9089,104000,5976,5.7462,105.7462
+South Sinai,2022,113795,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,109976,3819,3.4726,104000,9795,9.4183,109.4183
+South Sinai,2023,115611,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,113795,1816,1.5959,104000,11611,11.1644,111.1644
+South Sinai,2024,117388,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,115611,1777,1.5371,104000,13388,12.8731,112.8731
+Suez,2018,738000,2018-01-01,"Rounded to nearest 1,000 in source","Rounded to nearest 1,000 in source",https://www.capmas.gov.eg/pdf/new_Pdf/20185911055_pop.pdf,649697,88303,13.5914,738000,0,0.0,100.0
+Suez,2019,749657,2019-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/201937112036_%D8%B3%D9%83%D8%A7%D9%86%202019.pdf,738000,11657,1.5795,738000,11657,1.5795,101.5795
+Suez,2020,760589,2020-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202041311839_pop.pdf,749657,10932,1.4583,738000,22589,3.0608,103.0608
+Suez,2021,770526,2021-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/2021530114249_pop_n.pdf,760589,9937,1.3065,738000,32526,4.4073,104.4073
+Suez,2022,778970,2022-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/202251894348_population.pdf,770526,8444,1.0959,738000,40970,5.5515,105.5515
+Suez,2023,788421,2023-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/pdf/new_Pdf/20238713628_pop2023%20-%20e.pdf,778970,9451,1.2133,738000,50421,6.8321,106.8321
+Suez,2024,797045,2024-01-01,Published as persons,Published as persons,https://www.capmas.gov.eg/Admin/Pages%20Files/20245121324361-%20pop_new.pdf,788421,8624,1.0938,738000,59045,8.0007,108.0007

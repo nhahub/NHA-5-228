@@ -1,0 +1,9 @@
+﻿period,geography,theme,indicator,value,unit,sdg6_alignment,source_url,notes
+2022,Egypt,Drain network telemetry,Water-level telemetry sites on drains,51,sites,SDG 6.3 / 6.5,https://www.mwri.gov.eg/?p=19300,Drainage authority remote-monitoring sites.
+2022,Rahawy Drain; Trowga Station,Water quality monitoring,Water-quality telemetry sites,2,sites,SDG 6.3,https://www.mwri.gov.eg/?p=19300,Named water-quality monitoring sites in drainage system.
+2021/2022,Egypt,Water quality information system,Water-quality database and Nile/branches quality index,,system,SDG 6.3,https://www.mwri.gov.eg/?p=19239,Internal database reported by MWRI; row-level measurements not publicly exposed on searched pages.
+2022,Dakahlia; Gharbia; Kafr El-Sheikh,Water quality improvement,Kitchener Drain project service area,588000,feddans,SDG 6.3 / 6.5,https://www.mwri.gov.eg/?p=19300,Project includes monitoring of water quality and discharge.
+2022,Dakahlia; Gharbia; Kafr El-Sheikh,Water quality improvement,Population around Kitchener Drain project,2.4,million people,SDG 6.3 / 6.5,https://www.mwri.gov.eg/?p=19300,Approximate population in project area.
+Current page,Bloukhar Canal pilot area,Irrigation efficiency monitoring,Weirs installed to measure irrigation water quantities,10,weirs,SDG 6.4,https://www.mwri.gov.eg/?page_id=27827,"Pilot also measures drainage water, groundwater levels, soil salinity/permeability, irrigation/drainage water quality, and prepares a water balance."
+2026-06-28,Lake Nasser - High Dam East Port,Incident water quality monitoring,Initial water samples collected,9,samples,SDG 6.3,https://www.mwri.gov.eg/?p=35125,Initial results reported compliant except limited dissolved-oxygen impact at incident site.
+2025-10,North Delta,Groundwater/coastal monitoring,Sea-level monitoring stations,6,stations,SDG 6.5 / climate resilience,https://www.mwri.gov.eg/?p=30510,National monitoring network expansion.

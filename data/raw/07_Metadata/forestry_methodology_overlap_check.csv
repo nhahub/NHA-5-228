@@ -1,0 +1,25 @@
+﻿governorate,reference_year,historical_value,modern_methodology_value,match,decision,note
+Aswan,2021,234,234,True,Use modern methodology for overlapping period,Values match.
+Aswan,2022,4,4,True,Use modern methodology for overlapping period,Values match.
+Beni Suef,2021,125,125,True,Use modern methodology for overlapping period,Values match.
+Beni Suef,2022,18,18,True,Use modern methodology for overlapping period,Values match.
+Fayoum,2021,3,3,True,Use modern methodology for overlapping period,Values match.
+Fayoum,2022,2,2,True,Use modern methodology for overlapping period,Values match.
+Giza,2021,5,5,True,Use modern methodology for overlapping period,Values match.
+Giza,2022,5,5,True,Use modern methodology for overlapping period,Values match.
+Luxor,2021,78,78,True,Use modern methodology for overlapping period,Values match.
+Luxor,2022,1,1,True,Use modern methodology for overlapping period,Values match.
+Matrouh,2021,25,25,True,Use modern methodology for overlapping period,Values match.
+Matrouh,2022,4,4,True,Use modern methodology for overlapping period,Values match.
+New Valley,2021,61,61,True,Use modern methodology for overlapping period,Values match.
+New Valley,2022,1,1,True,Use modern methodology for overlapping period,Values match.
+North Sinai,2021,44,44,True,Use modern methodology for overlapping period,Values match.
+North Sinai,2022,1,1,True,Use modern methodology for overlapping period,Values match.
+Qena,2021,131,131,True,Use modern methodology for overlapping period,Values match.
+Qena,2022,38,38,True,Use modern methodology for overlapping period,Values match.
+Red Sea,2021,40,40,True,Use modern methodology for overlapping period,Values match.
+Red Sea,2022,7,7,True,Use modern methodology for overlapping period,Values match.
+Sohag,2021,174,174,True,Use modern methodology for overlapping period,Values match.
+Sohag,2022,80,80,True,Use modern methodology for overlapping period,Values match.
+South Sinai,2021,24,,False,Use modern methodology for overlapping period,Mismatch proves the two tables should not be concatenated blindly.
+South Sinai,2022,3,3,True,Use modern methodology for overlapping period,Values match.

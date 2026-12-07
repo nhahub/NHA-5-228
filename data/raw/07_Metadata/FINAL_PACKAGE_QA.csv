@@ -1,0 +1,9 @@
+﻿check,result,expected,status
+Main master rows,189,27 governorates x 7 years,PASS
+Master duplicate keys,0,0,PASS
+Official SDG6 score dataset rows,27,27,PASS
+Available official SDG6 scores,26,26,PASS
+North Sinai official SDG6 score,N/A,N/A,PASS
+Official score populated outside 2021 rows,0,0,PASS
+Localization report index rows,27,27,PASS
+CSV files with QA FAIL,0,0,PASS

@@ -1,0 +1,36 @@
+﻿theme,indicator,value,unit,year,source,source_url
+Land,Total area excluding coastal water,100145.0,1000 ha,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Land,Cultivated area (arable + permanent crops),4058.0,1000 ha,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Population,Total population,112618.25,1000 inhabitants,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Population,Rural population share,53.89,percent,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Water resources,Long-term average annual precipitation,18.1,mm/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Water resources,Internal renewable water resources,1.0,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Water resources,External renewable water resources,56.5,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Water resources,Total actual renewable water resources,57.5,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Water resources,Dependency ratio,98.26,percent,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Water resources,Total renewable water resources per capita,510.57,m3/person/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Dams,Total dam capacity,168.2,km3,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Withdrawal,Total water withdrawal,77.5,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Withdrawal,Total water withdrawal per capita,688.17,m3/person/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Withdrawal,Agricultural water withdrawal,61.35,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Withdrawal,Industrial water withdrawal,5.4,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Withdrawal,Municipal water withdrawal,10.75,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Withdrawal,Groundwater withdrawal,6.5,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Non-conventional,Desalinated water produced,0.2,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Non-conventional,Direct use of treated municipal wastewater for irrigation,0.29,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Non-conventional,Direct use of agricultural drainage water,11.9,km3/year,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Irrigation,Total area equipped for irrigation,3823.0,1000 ha,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Irrigation,Equipped irrigation area as share of cultivated area,94.21,percent,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Irrigation,Area actually irrigated,3422.0,1000 ha,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Irrigation,Actually irrigated as share of equipped area,89.51,percent,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Irrigation technology,Surface irrigation,2891.08,1000 ha,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Irrigation technology,Sprinkler irrigation,434.19,1000 ha,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+Irrigation technology,Localized irrigation,497.73,1000 ha,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+SDG 6.4.1,Water-use efficiency,5.67,USD/m3,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+SDG 6.4.1,Irrigated agriculture water-use efficiency,0.82,USD/m3,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+SDG 6.4.1,Industrial water-use efficiency,26.09,USD/m3,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+SDG 6.4.1,Services water-use efficiency,23.06,USD/m3,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+SDG 6.4.2,Water stress,141.17,percent,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+SDG 6.4.2,Agricultural sector contribution to water stress,111.75,percent,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+SDG 6.4.2,Industrial sector contribution to water stress,9.84,percent,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf
+SDG 6.4.2,Municipal sector contribution to water stress,19.58,percent,2022,FAO AQUASTAT,https://storage.googleapis.com/fao-aquastat.appspot.com/countries_regions/factsheets/summary_statistics/en/EGY-CF.pdf

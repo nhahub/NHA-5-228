@@ -1,0 +1,12 @@
+﻿period,geography,component_group,indicator,value,unit,sdg6_alignment,source_url,notes
+2016 baseline,Egypt,Water needs,Total current water needs including virtual water,110.0,billion m3/year,Context,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Strategy document dated December 2016.
+2016 baseline,Egypt,Virtual water,Imported virtual water,30.0,billion m3/year,Context,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Embedded in imported food/agricultural/animal products.
+2016 baseline,Egypt,Water needs,Net water needs after excluding imported virtual water,80.0,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Do not compare directly with 2024/25 without checking methodology.
+2016 baseline,Egypt,Water resources,Total traditional fresh water resources,59.25,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Historical strategy baseline.
+2016 baseline,Egypt,Water resources,Nile water,55.5,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Historical strategy baseline.
+2016 baseline,Egypt,Water resources,Deep groundwater,2.1,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Historical strategy baseline.
+2016 baseline,Egypt,Water resources,Rainfall and flash floods,1.3,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Historical strategy baseline.
+2016 baseline,Egypt,Water resources,Desalination of saline/brackish water,0.35,billion m3/year,SDG 6.4,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Historical strategy baseline.
+2016 baseline,Egypt,Water gap,Water gap,20.75,billion m3/year,SDG 6.4 / 6.5,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Gap between net needs and traditional resources in strategy baseline.
+2016 baseline,Egypt,Reuse,Agricultural drainage water reuse,21.0,billion m3/year,SDG 6.3 / 6.4,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Includes multiple reuse components described by MWRI.
+2016 baseline,Egypt,Sector share,Agriculture share of water needs,75.0,percent,SDG 6.4,https://www.mwri.gov.eg/wp-content/uploads/2020/03/WaterStaretgy2050.pdf,Approximate share stated in strategy.

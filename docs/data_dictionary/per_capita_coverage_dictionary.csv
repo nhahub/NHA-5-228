@@ -1,0 +1,4 @@
+﻿feature,definition,unit,calculation,usage_rule,grain,source_file
+hcww_produced_per_capita_m3_year,Produced water per resident,m³/person/year,"Produced MCM x 1,000,000 / population",HCWW governorate panel; not an all-provider CAPMAS figure,Governorate x reference year,HCWW water panel + CAPMAS population panel
+hcww_reported_per_capita_m3_year,Sold/consumed water per resident,m³/person/year,"Reported MCM x 1,000,000 / population",Sold 2018-2021 and consumed 2022-2024; do not compare across the definition break,Governorate x reference year,HCWW water panel + CAPMAS population panel
+hcww_gap_per_capita_m3_year,Produced-minus-reported accounting gap per resident,m³/person/year,"Gap MCM x 1,000,000 / population","Accounting gap, not confirmed physical leakage",Governorate x reference year,HCWW water panel + CAPMAS population panel

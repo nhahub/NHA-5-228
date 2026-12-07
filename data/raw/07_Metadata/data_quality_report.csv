@@ -1,0 +1,46 @@
+﻿file,rows,columns,missing_cells,duplicate_full_rows,primary_key,primary_key_duplicate_rows,status
+01_Core/governorate_agriculture_panel.csv,351,9,669,0,year + governorate,0,PASS_WITH_EXPECTED_MISSING
+01_Core/governorate_analysis_master.csv,189,48,2865,0,reference_year + governorate,0,PASS_WITH_EXPECTED_MISSING
+01_Core/governorate_water_panel.csv,189,20,375,0,reference_year + governorate,0,PASS_WITH_EXPECTED_MISSING
+01_Core/national_water_production_consumption.csv,4,8,0,0,,0,PASS
+01_Core/water_aggregate_regions.csv,4,13,0,0,,0,PASS
+02_SDG6/environmental_pressure_governorate.csv,81,8,4,0,year + governorate,0,PASS_WITH_EXPECTED_MISSING
+02_SDG6/forestry_reuse_area_modern.csv,24,7,1,0,,0,PASS_WITH_EXPECTED_MISSING
+02_SDG6/governorate_sdg6_localization_score_2023.csv,27,12,1,0,governorate + report_year,0,PASS_WITH_EXPECTED_MISSING
+02_SDG6/governorate_wash_2021.csv,27,11,5,0,survey_year + governorate,0,PASS_WITH_EXPECTED_MISSING
+02_SDG6/lake_water_quality_panel.csv,36,8,1,0,year + lake,0,PASS_WITH_EXPECTED_MISSING
+02_SDG6/national_sdg6_benchmarks.csv,32,10,10,0,,0,PASS_WITH_EXPECTED_MISSING
+02_SDG6/nile_water_quality_monitoring_points.csv,65,5,30,0,,0,PASS_WITH_EXPECTED_MISSING
+02_SDG6/treated_wastewater_forestry_historical.csv,187,7,42,0,,0,PASS_WITH_EXPECTED_MISSING
+02_SDG6/treated_wastewater_forestry_modern.csv,24,8,1,0,,0,PASS_WITH_EXPECTED_MISSING
+02_SDG6/wastewater_national_panel.csv,4,11,0,0,fiscal_year,0,PASS
+03_Agriculture/agricultural_drainage_reuse_national.csv,13,5,0,0,,0,PASS
+03_Agriculture/agricultural_drainage_reuse_regional.csv,4,5,0,0,,0,PASS
+03_Agriculture/agriculture_national_totals_2011_2023.csv,13,9,27,0,,0,PASS_WITH_EXPECTED_MISSING
+03_Agriculture/irrigation_system_efficiency.csv,40,6,0,0,year + crop_group + irrigation_system,0,PASS
+03_Agriculture/irrigation_water_productivity.csv,15,6,0,0,year + irrigation_system,0,PASS
+04_National_Context/fao_aquastat_egypt_2022.csv,35,7,0,0,,0,PASS
+04_National_Context/mwri_strategy2050_baseline_2016.csv,11,9,0,0,,0,PASS
+04_National_Context/mwri_water_balance_2024_2025.csv,11,9,0,0,,0,PASS
+04_National_Context/national_water_resources_by_source.csv,72,6,18,0,,0,PASS_WITH_EXPECTED_MISSING
+04_National_Context/national_water_use_by_type.csv,30,6,0,0,,0,PASS
+05_Supporting/hcww_official_case_studies.csv,32,12,2,0,,0,PASS_WITH_EXPECTED_MISSING
+05_Supporting/hydrology_high_dam_monthly_2011_2015.csv,60,8,0,0,,0,PASS
+05_Supporting/hydrology_nile_discharge_2011_2015.csv,40,5,3,0,,0,PASS_WITH_EXPECTED_MISSING
+05_Supporting/mwri_flood_resilience_2024.csv,6,9,4,0,,0,PASS_WITH_EXPECTED_MISSING
+05_Supporting/mwri_groundwater_case_studies.csv,13,9,0,0,,0,PASS
+05_Supporting/mwri_irrigation_drainage_operations_2025_2026.csv,10,9,0,0,,0,PASS
+05_Supporting/mwri_water_quality_projects.csv,8,9,1,0,,0,PASS_WITH_EXPECTED_MISSING
+05_Supporting/mwri_water_reuse_projects.csv,3,12,3,0,,0,PASS_WITH_EXPECTED_MISSING
+06_Dimensions/dim_governorate.csv,27,8,16,0,governorate,0,PASS_WITH_EXPECTED_MISSING
+06_Dimensions/governorate_population_2018_2024.csv,189,8,0,0,year + governorate,0,PASS
+07_Metadata/data_catalog.csv,21,5,0,0,,0,PASS
+07_Metadata/data_quality_report.csv,42,8,31,0,,0,PASS_WITH_EXPECTED_MISSING
+07_Metadata/exclusion_log.csv,10,3,0,0,,0,PASS
+07_Metadata/field_dictionary.csv,13,4,0,0,,0,PASS
+07_Metadata/final_upgrade_QA.csv,6,4,0,0,,0,PASS
+07_Metadata/forestry_methodology_overlap_check.csv,24,7,1,0,,0,PASS_WITH_EXPECTED_MISSING
+07_Metadata/localization_reports_index.csv,27,6,0,0,governorate,0,PASS
+07_Metadata/merge_guide.csv,12,6,0,0,,0,PASS
+07_Metadata/open_data_gaps.csv,6,8,0,0,,0,PASS
+07_Metadata/source_registry.csv,16,4,0,0,,0,PASS

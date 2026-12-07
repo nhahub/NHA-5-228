@@ -1,0 +1,8 @@
+area,status,note
+Master structure,PASS,189 rows = 27 governorates × 7 years
+Primary key / duplicates,PASS,No duplicate governorate-year keys
+Water definition,PASS,Sold water 2018-2021; consumed water 2022-2024
+Missing values,PASS WITH KNOWN LIMITATIONS,Mostly structural/source-driven missingness
+Water calculations,PASS,Gap and loss formulas validated
+Percentage ranges,PASS,No invalid WASH/SDG6/loss percentages
+Outliers,REVIEW ONLY,Flagged; none removed in Phase 1

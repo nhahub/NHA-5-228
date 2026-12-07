@@ -1,0 +1,51 @@
+﻿dataset,field,definition,grain
+fact_governorate_water_population_2018_2024,reference_year,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,fiscal_year,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,governorate,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,reported_water_measure_type,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,reporting_basis,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,water_reporting_regime,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,total_water_produced_mcm,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,total_water_reported_mcm,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,reported_water_gap_mcm,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,reported_water_gap_rate_pct,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,published_water_loss_percentage,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,population_estimate,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,population_reference_date,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,population_precision_note,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,population_yoy_change_persons,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,population_yoy_growth_pct,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,population_2018_base,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,population_change_since_2018_persons,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,population_growth_since_2018_pct,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,population_index_2018_100,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,hcww_produced_per_capita_m3_year,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,hcww_reported_per_capita_m3_year,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,hcww_gap_per_capita_m3_year,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,per_capita_reporting_basis,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,previous_reference_year,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,same_regime_yoy_allowed,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,comparison_status,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,produced_water_yoy_pct_review_only,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,reported_water_yoy_pct,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,reported_water_yoy_change_mcm,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,reported_gap_yoy_change_mcm,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,reported_gap_rate_yoy_change_pp,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,yoy_outlier_flag,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,yoy_outlier_reason,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,source_review_flag,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,source_review_reason,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,published_rate_difference_pp,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,published_rate_review_flag,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,company_cluster,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_water_population_2018_2024,company_cluster_basis,See the Phase 1 notebook that creates this field and the source notes in docs/qa.,Governorate x reference year
+fact_governorate_reported_water_yoy_comparable,governorate,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison
+fact_governorate_reported_water_yoy_comparable,reference_year,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison
+fact_governorate_reported_water_yoy_comparable,fiscal_year,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison
+fact_governorate_reported_water_yoy_comparable,previous_reference_year,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison
+fact_governorate_reported_water_yoy_comparable,water_reporting_regime,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison
+fact_governorate_reported_water_yoy_comparable,reported_water_yoy_pct,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison
+fact_governorate_reported_water_yoy_comparable,reported_water_yoy_change_mcm,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison
+fact_governorate_reported_water_yoy_comparable,reported_gap_yoy_change_mcm,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison
+fact_governorate_reported_water_yoy_comparable,reported_gap_rate_yoy_change_pp,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison
+fact_governorate_reported_water_yoy_comparable,comparison_status,Same-regime year-to-year comparison; see P1-01.,Governorate x reference year with valid comparison

@@ -1,0 +1,11 @@
+{
+  "sql_validation": "PASS_SQLITE_SEMANTIC_EMULATION_ONLY_NOT_MYSQL_LIVE",
+  "tables_loaded": 13,
+  "annual_rows": 7,
+  "growth_rows": 27,
+  "review_count": 5,
+  "endpoints_count": 27,
+  "yoy_rows": 189,
+  "sql_python_parity": "PASS",
+  "mysql_live_execution": "NOT_RUN"
+}

@@ -1,0 +1,18 @@
+digraph ERD {
+ graph [rankdir=LR,bgcolor="white",pad=0.18,nodesep=0.42,ranksep=0.85,fontname="DejaVu Sans"];
+ node [shape=record,style="rounded,filled",fillcolor="#F1F6FB",color="#97B3CE",fontname="DejaVu Sans",fontsize=12,margin="0.17,0.11"];
+ edge [color="#6EA4C5",arrowsize=0.65,penwidth=1.3,fontname="DejaVu Sans",fontsize=10];
+ gov [label="{dim_governorate|PK governorate}",fillcolor="#D9F5F4"];
+ yr [label="{dim_year|PK reference_year}",fillcolor="#D9F5F4"];
+ core [label="{fact_governorate_water_population|PK governorate + reference_year|HCWW production and population}",fillcolor="#E7E6FF"];
+ wash [label="{fact_wash_household_survey|PK survey_year + governorate|2021 sample}"];
+ sdg [label="{fact_sdg6_localization_2023|PK governorate|2023 score}"];
+ prov [label="{fact_national_provider_2024|PK provider + reference_year|FY2023/24}",fillcolor="#FFF4E1"];
+ sewage [label="{fact_national_treated_sewage_2018_2024|PK fiscal_year}",fillcolor="#FFF4E1"];
+ reuse [label="{fact_agricultural_drainage_reuse_national_2018_2023|PK year}",fillcolor="#FFF4E1"];
+ gov -> core [label="1:n"];
+ yr -> core [label="1:n"];
+ gov -> sdg [label="1:n"];
+ {rank=same; prov; sewage; reuse;}
+ subgraph cluster_c {label="Independent context grains — do not join as governorate-year facts";fontcolor="#45637A";color="#C8D5E1";style="dashed";prov;sewage;reuse;}
+}

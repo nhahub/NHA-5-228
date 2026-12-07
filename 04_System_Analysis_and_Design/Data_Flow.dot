@@ -1,0 +1,19 @@
+digraph Flow {
+ graph [rankdir=LR,bgcolor="white",pad=0.2,ranksep=0.6,nodesep=0.35];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=14,penwidth=1.5,color="#8CBED6",fillcolor="#F0F8FC",margin="0.2,0.15"];
+ edge [color="#4779A3",penwidth=1.6,arrowsize=0.9];
+ A[label="Official source data
+CAPMAS | EFHS | MPED/UNDP",fillcolor="#E5F4FF"];
+ B[label="Python notebooks
+Clean | standardize | derive"];
+ C[label="Curated CSVs
+27 governors x 7 years"];
+ D[label="MySQL / SQL
+Model | query | cross-check"];
+ E[label="Power BI
+Home + 7 analysis pages",fillcolor="#E5FBF6"];
+ F[label="Evidence-led insights
+Benchmark & review priorities",fillcolor="#FFF3DF"];
+ A->B->C->D->E->F;
+ C->E [style=dashed,label="report data"];
+}

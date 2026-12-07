@@ -1,0 +1,37 @@
+[
+  {
+    "file": "06_Integration_and_Final_QA.ipynb",
+    "status": "PASS",
+    "seconds": 2.4
+  },
+  {
+    "file": "01_Water_Production_and_Trends.ipynb",
+    "status": "PASS",
+    "seconds": 6.0
+  },
+  {
+    "file": "02_Population_and_Per_Capita.ipynb",
+    "status": "PASS",
+    "seconds": 4.0
+  },
+  {
+    "file": "03_Population_and_Water_Relationships.ipynb",
+    "status": "PASS",
+    "seconds": 4.0
+  },
+  {
+    "file": "04_WASH_and_SDG6.ipynb",
+    "status": "PASS",
+    "seconds": 4.3
+  },
+  {
+    "file": "05_National_Providers_and_Context.ipynb",
+    "status": "PASS",
+    "seconds": 3.7
+  },
+  {
+    "file": "06_Irrigation_and_Reuse_Context.ipynb",
+    "status": "PASS",
+    "seconds": 4.1
+  }
+]

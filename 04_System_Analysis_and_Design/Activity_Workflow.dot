@@ -1,0 +1,12 @@
+digraph Act {
+ graph[rankdir=TB,bgcolor="white",pad=0.15,nodesep=0.25,ranksep=0.37];
+ node[shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=14,color="#8DC7DA",fillcolor="#EDF8FA",margin="0.17,0.11"];
+ A[label="Select approved official datasets",fillcolor="#DDF5FA"];
+ B[label="Normalize names, reference years & units"];
+ C[label="Validate 27 × 7 governorate-year keys"];
+ D[label="Derive growth, per-resident and benchmark measures"];
+ E[label="Cross-check with SQL"];
+ F[label="Build interactive Power BI report"];
+ G[label="Inspect insights & document limitations",fillcolor="#E8F8EF"];
+ A->B->C->D->E->F->G;
+}

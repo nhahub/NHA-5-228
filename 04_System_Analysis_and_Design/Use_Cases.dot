@@ -1,0 +1,14 @@
+digraph Uses {
+ graph[rankdir=LR,bgcolor="white",pad=0.15,ranksep=0.7,nodesep=0.27];
+ node[fontname="DejaVu Sans",fontsize=13];
+ A[label="Analyst / Presenter",shape=oval,color="#179DB4",fontcolor="#154C64"];
+ B[label="DEPI Evaluator",shape=oval,color="#179DB4",fontcolor="#154C64"];
+ node[shape=box,style="rounded,filled",fillcolor="#EDF8FB",color="#8AC7DA",margin="0.22,0.15"];
+ U1[label="Validate source data"];
+ U2[label="Explore annual trends"];
+ U3[label="Compare governorates"];
+ U4[label="Inspect context snapshots"];
+ U5[label="Review benchmark priorities"];
+ A->U1; A->U2; A->U3; A->U4; A->U5;
+ B->U2; B->U3; B->U4; B->U5;
+}

@@ -1,0 +1,19 @@
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local Power BI caches / settings
+.pbi/cache.abf
+**/.pbi/localSettings.json
+# runtime outputs
+.pytest_cache/
+coverage/
